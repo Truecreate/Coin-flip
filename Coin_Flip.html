@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coin-flip</title>
+</head>
+<body>
+  <script>
+    const flip = Math.random();
+    const result = flip < 0.5 ? 'heads' : 'tails'
+
+    const guess = prompt('Choose heads or tails') ;
+    alert(guess === result ? 'You win!' : 'You loose!');
+
+  </script>
+</body>
+</html>
